@@ -2,8 +2,8 @@
   "ver": "0.1",
   "info": {
     "id": "",
-    "name": "",
-    "description": "",
+    "name": "Aurora",
+    "description": "This shader shows green and purple waves slowly moving across the night sky. It was inspired by the Aurora Borealis.",
     "tags": []
   },
   "renderpass": [
